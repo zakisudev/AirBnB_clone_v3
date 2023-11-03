@@ -1,5 +1,6 @@
 #!/usr/bin/python3
 """ Flask App """
+import utils.session
 import os
 from flask import Flask, jsonify
 from models import storage
